@@ -284,7 +284,6 @@ h2 {
     }
 }
 
-/* Contact Section */
 #contact {
   padding: 60px 20px;
   background: linear-gradient(135deg, #2f192e, #30192d);
@@ -357,7 +356,6 @@ h2 {
   background: #1b4ec9;
 }
 
-/* Popup message */
 .popup-msg {
   margin-top: 15px;
   font-weight: bold;
