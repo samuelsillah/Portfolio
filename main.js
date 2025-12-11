@@ -11,7 +11,7 @@ form.addEventListener("submit", async (e) => {
   };
 
   try {
-    const res = await fetch("https://script.google.com/macros/s/AKfycbw2H2RRaNN_-hIt7CTMgsQAesIVDZkgFDzd_pNwPHMUIfRKM9JLFGWqhSWA8wProQ02/exec", {
+    const res = await fetch("https://script.google.com/macros/s/AKfycbz8OJmUrlvN124SzYNP3IysHESwIEt_vi2uvVc3ynls_SO4PHDTWydWVGdNJRMyDcBE/exec", {
       method: "POST",
       body: JSON.stringify(data),
     });
