@@ -283,3 +283,89 @@ h2 {
         grid-template-rows:repeat(4, auto);
     }
 }
+
+/* Contact Section */
+#contact {
+  padding: 60px 20px;
+  background: linear-gradient(135deg, #2f192e, #30192d);
+  color: #fff;
+  text-align: center;
+}
+
+.contact-title {
+  font-size: 32px;
+  margin-bottom: 30px;
+  color: #2f72ff;
+}
+
+#contactForm {
+  max-width: 500px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.input-group {
+  position: relative;
+}
+
+.input-group i {
+  position: absolute;
+  top: 50%;
+  left: 12px;
+  transform: translateY(-50%);
+  color: #2f72ff;
+  font-size: 18px;
+}
+
+#contactForm input,
+#contactForm textarea {
+  width: 100%;
+  padding: 12px 12px 12px 40px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+#contactForm input:focus,
+#contactForm textarea:focus {
+  border-color: #2f72ff;
+  box-shadow: 0 0 8px rgba(47, 114, 255, 0.3);
+  outline: none;
+}
+
+#contactForm textarea {
+  height: 140px;
+  resize: none;
+}
+
+#contactForm button {
+  padding: 12px;
+  background: #2f72ff;
+  color: #fff;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+#contactForm button:hover {
+  background: #1b4ec9;
+}
+
+/* Popup message */
+.popup-msg {
+  margin-top: 15px;
+  font-weight: bold;
+  font-size: 16px;
+  opacity: 0;
+  transition: opacity 0.5s ease;
+}
+
+.popup-msg.show {
+  opacity: 1;
+}
